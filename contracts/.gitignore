@@ -1,0 +1,11 @@
+# Foundry build & cache artifacts
+out/
+cache/
+broadcast/
+!broadcast/**/dry-run/
+.gas-snapshot
+
+# Secrets — never commit keys or env files
+.env
+.env.*
+!.env.example
